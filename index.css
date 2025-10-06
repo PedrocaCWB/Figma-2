@@ -1,0 +1,41 @@
+/* largura do container 360  espaçamento direita e esquerda 24pixels e todo o resto tbm botoes, 
+div profile e links 24 altura e largura, espaçamento entree os botoes 26pixels*/
+
+/* .container { */
+    /* background-position: top center;
+    background-size: cover;
+    font-family: sans-serif;
+    color: #fff;
+    margin: auto;
+    height: 360px;
+    width: 712px;
+    margin-top: 56px;
+    espaço interno 24px */
+/* } */
+/* #id_profile{
+    text-align: center; */
+    /* espaço interno 24px */
+    /* border: 3px solid #fff; */
+/* } */
+/* .profile_img{
+    width: 112px;
+    margin: auto;
+} */
+/* .profile_p{
+    font-weight: 500px;
+    line-height: 24px;
+    margin-top: 8px;
+} */
+/* ul,li,a{
+    text-decoration: none;
+    display: flex; */
+    /* flex-direction: column;
+    gap: 16px;
+    padding: 24px 0px; */
+    /* justify-content: center;
+    align-items: center; */
+    /* espaço interno(16px, 24px) */
+    /* background: rgba(255, 255, 255, 0.5);
+    border: 8px;
+    font-weight: 500px;
+} */
